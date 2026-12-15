@@ -5,9 +5,15 @@
         <link rel="stylesheet" href="mainPageStyle.css">
     </head>
     <body>
-        <div class="title-box" id="title-box-container">
-            <h1 id="main-title-text">DEV EX MACHINA</h1>
-        </div>
+        <!-- TITLE CODE STARTS (COPY ONTO NEW PAGES FOR THE SAME TITLE)-->
+        <div class="title-box" id="title-box-container"></div>
+        <script>
+            fetch('/CommonPageElements/TitleBox/TitleBox.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('title-box-container').innerHTML = data;});
+        </script>
+        <!-- TITLE CODE ENDS-->
 
         <!-- NAV BAR CODE STARTS (COPY ONTO NEW PAGES FOR THE SAME NAVBAR)-->
         <div class="nav-bar" id="nav-bar-container"></div>
@@ -22,7 +28,6 @@
         <div class="main-page-content" id="main-page-box">
             <div class="main-text-box" id="main-text-box">
                 <p>Boxes with different sections of text will appear here with all the text in them</p>
-
             </div>
 
             <div class="side-bar" id="side-bar-box">

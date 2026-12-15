@@ -1,0 +1,18 @@
+#title-box-container
+{
+    align-content: center;
+    background-color: beige;
+    border: 3px solid sienna;
+    box-shadow: 3px 3px 8px black;
+    text-align: center;
+}
+
+#main-title-text
+{
+  align-content: center;
+  color: darkslategray;
+  font-family: IBM-Plex-Serif-Bold;
+  font-size: 100px;
+  text-align: center;
+  text-shadow: 3px 3px 3px black;
+}
