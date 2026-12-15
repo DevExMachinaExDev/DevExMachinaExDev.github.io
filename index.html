@@ -9,14 +9,20 @@
             <h1 id="main-title-text">DEV EX MACHINA</h1>
         </div>
 
-        <div class="nav-bar" id="nav-bar-container">
-            <p>This will be the nav bar at the top of the screen</p>
-        </div>
+        <!-- NAV BAR CODE STARTS (COPY ONTO NEW PAGES FOR THE SAME NAVBAR)-->
+        <div class="nav-bar" id="nav-bar-container"></div>
+        <script>
+            fetch('/CommonPageElements/NavBar/navBar.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('nav-bar-container').innerHTML = data;});
+        </script>
+        <!-- NAV BAR CODE STARTS ENDS-->
         
         <div class="main-page-content" id="main-page-box">
             <div class="main-text-box" id="main-text-box">
                 <p>Boxes with different sections of text will appear here with all the text in them</p>
-                
+
             </div>
 
             <div class="side-bar" id="side-bar-box">

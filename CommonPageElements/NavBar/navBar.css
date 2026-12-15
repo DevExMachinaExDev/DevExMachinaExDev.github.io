@@ -1,0 +1,15 @@
+#nav-bar-container
+{
+  align-content: center;
+  background-color: beige;
+  border: 3px solid sienna;
+  box-shadow: 3px 3px 8px black;
+  color: dimgray;
+}
+
+.nav-bar-text-element
+{
+  text-align: left;
+  color:blue;
+}
+
