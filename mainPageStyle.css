@@ -1,34 +1,56 @@
+/*============================================= 
+GENERAL BODY 
+=============================================*/
+
 body
 {
   background-color: blanchedalmond;
   border: 3px solid sienna;
 }
 
-#title-box-container {
+/*=============================================
+TITLE BOX
+=============================================*/
+#title-box-container
+{
     align-content: center;
     background-color: beige;
-    text-align: center;
-
     border: 3px solid sienna;
-
     box-shadow: 3px 3px 8px black;
+    text-align: center;
 }
 
 #main-title-text
 {
-  font-family: IBM-Plex-Serif-Bold;
-  color: darkslategray;
-  text-shadow: 3px 3px 3px black;
   align-content: center;
-  text-align: center;
+  color: darkslategray;
+  font-family: IBM-Plex-Serif-Bold;
   font-size: 100px;
+  text-align: center;
+  text-shadow: 3px 3px 3px black;
 }
 
+/*=============================================
+NAV BAR 
+=============================================*/
 
 
 
+/*=============================================
+TEXT SECTIONS 
+=============================================*/
 
-/* FONTS */
+
+
+/*=============================================
+SIDE BAR 
+=============================================*/
+
+
+
+/*============================================= 
+FONTS 
+=============================================*/
 
 @font-face 
 {
