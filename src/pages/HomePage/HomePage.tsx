@@ -1,6 +1,8 @@
+import WebsiteTitle from "../../components/WebsiteTitle/websiteTitle";
+
 function HomePage() {
   return (
-    <h1>This is the home page!</h1>
+    <WebsiteTitle />
   );
 }
 
