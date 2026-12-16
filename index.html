@@ -1,38 +1,13 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>DevExMachina Main page</title>
-        <link rel="stylesheet" href="/WebPages/HomePage/mainPageStyle.css">
-    </head>
-    <body>
-        <!-- TITLE CODE STARTS (COPY ONTO NEW PAGES FOR THE SAME TITLE)-->
-        <div class="title-box" id="title-box-container"></div>
-        <script>
-            fetch('/CommonPageElements/TitleBox/TitleBox.html')
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById('title-box-container').innerHTML = data;});
-        </script>
-        <!-- TITLE CODE ENDS-->
-
-        <!-- NAV BAR CODE STARTS (COPY ONTO NEW PAGES FOR THE SAME NAVBAR)-->
-        <div class="nav-bar" id="nav-bar-container"></div>
-        <script>
-            fetch('/CommonPageElements/NavBar/navBar.html')
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById('nav-bar-container').innerHTML = data;});
-        </script>
-        <!-- NAV BAR CODE STARTS ENDS-->
-        
-        <div class="main-page-content" id="main-page-box">
-            <div class="main-text-box" id="main-text-box">
-                <p>Boxes with different sections of text will appear here with all the text in them</p>
-            </div>
-
-            <div class="side-bar" id="side-bar-box">
-                <p>this will be a sidebar on the right of the page with links to things like currently updated pages etc.</p>
-            </div>
-        </div>
-    </body>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>devexmachinaexdev-github-io</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
